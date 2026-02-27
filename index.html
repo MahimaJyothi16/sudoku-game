@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>Sudoku Game</h1>
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div class="info">
+            <div id="timer">Time: 00:00</div>
+            <div id="score">Score: 1000</div>
+        </div>
+        <div id="grid"></div>
+        <div class="controls">
+            <button onclick="giveHint()">Hint (3 left)</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
